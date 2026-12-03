@@ -43,6 +43,7 @@ nombre = "Valeria"
 numero = 156
 
 
+
 # a) Usando comas
 # (tu código aquí)
 
@@ -76,3 +77,28 @@ comida2 = "hamburguesa"
 # Ejemplo: .upper(), .lower(), .replace(), etc.
 # ---------------------------------------------------------------
 # (tu código aquí)
+
+#----------------------------------------------------------------
+#Desafio extra:
+#Crear una lista con las letras separadas de la palabra
+#"parangaricutirimicuaro"
+#Crear 4 variables con palabras utilizando las letras
+#de esta lista. (Utilizando posiciones).
+#Uniendolas en una frase final.
+
+#Ejemplo: "Acuario"
+listaLetras = ["P", "a", "r", "a", "n", "g", "a", "r", "i", "c", "u", "t", "i", "r", "i", "m", "i", "c", "u", "a", "r", "o"]
+
+#Rio
+palabra1 = letra[2].upper() + letra[8] + letra[21]
+print(palabra1)
+
+#cortar
+palabra2 = letra[9].upper() + letra[21] + letra[11] + letra[1] * letra[7]
+
+#paga
+palabra3 = letra[0] + letra[1] + letra[5], letra[3]
+
+#Aura
+palabra4 = letra[1].upper() + letra[10] + letra[2] * letra[3]
+print(palabra4)
